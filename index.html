@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14100c">
+  <meta name="description" content="Savoria — an award-winning fine dining restaurant in New York City. Thoughtfully crafted cuisine, seasonal ingredients, and memorable moments. Reserve your table today.">
+  <meta property="og:title" content="Savoria — Fine Dining Restaurant">
+  <meta property="og:description" content="Where every bite tells a story. Exceptional food, meaningful moments.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200">
+  <title>Savoria — Fine Dining Restaurant in New York</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316110d'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23c3a15e' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1920">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript>
+    <style>
+      .preloader { display: none; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .hero-anim { opacity: 1 !important; transform: none !important; animation: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__mark">SAVORIA</span>
+      <span class="preloader__line"><span></span></span>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Savoria home">
+        <span class="brand__mark">Savoria</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#reservations">Reservations</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--gold btn--sm nav-cta" href="#reservations">Book a Table</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#home">Home</a></li>
+          <li><a class="mobile-menu__link" href="#about">About</a></li>
+          <li><a class="mobile-menu__link" href="#menu">Menu</a></li>
+          <li><a class="mobile-menu__link" href="#gallery">Gallery</a></li>
+          <li><a class="mobile-menu__link" href="#reservations">Reservations</a></li>
+          <li><a class="mobile-menu__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--gold mobile-menu__cta" href="#reservations">Book a Table</a>
+      <div class="mobile-menu__meta">
+        <a href="mailto:hello@savoria.com">hello@savoria.com</a>
+        <span>+1 (555) 123-4567</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow hero-anim">Fine Dining &bull; Est. 2018</p>
+        <h1 class="hero__title hero-anim">Where Every Bite<br>Tells a Story.</h1>
+        <p class="hero__sub hero-anim">Experience thoughtfully crafted cuisine, exceptional ingredients, and unforgettable moments at Savoria.</p>
+        <div class="hero__actions hero-anim">
+          <a class="btn btn--gold" href="#reservations">Reserve a Table</a>
+          <a class="btn btn--outline" href="#menu">Explore Our Menu</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+        <span class="hero__scroll-mouse"><span class="hero__scroll-dot"></span></span>
+        <span class="hero__scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <figure class="about__img-main">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1000" alt="Warmly lit interior of the Savoria dining room with wooden tables and candlelight" loading="lazy" width="1000" height="1200">
+            </figure>
+            <figure class="about__img-float" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&q=80&w=600" alt="" loading="lazy" width="600" height="600">
+            </figure>
+            <div class="about__badge" aria-hidden="true">
+              <span class="about__badge-num">12</span>
+              <span class="about__badge-label">Years of<br>Distinction</span>
+            </div>
+          </div>
+          <div class="about__content reveal" data-delay="120">
+            <p class="eyebrow">Our Story</p>
+            <h2 class="section-title">Crafted With Passion.<br>Served With Purpose.</h2>
+            <p class="section-text">Savoria brings together traditional culinary techniques and modern creativity, sourcing the finest local and seasonal ingredients from farms we know by name. Every plate that leaves our kitchen is a quiet statement of care, patience, and craft.</p>
+            <p class="section-text">From the first pour to the final course, we invite you to slow down and savour the moment.</p>
+            <div class="about__sign">
+              <span class="about__sign-name">Chef Alexander Reed</span>
+              <span class="about__sign-role">Executive Chef</span>
+            </div>
+            <a class="btn btn--dark" href="#chef">Discover Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signature" id="signature">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">From Our Kitchen</p>
+          <h2 class="section-title">Our Signature Creations</h2>
+          <p class="section-sub">Thoughtfully crafted dishes made with the finest seasonal ingredients.</p>
+        </div>
+        <div class="signature__grid">
+          <article class="dish-card reveal">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&q=80&w=800" alt="Creamy truffle mushroom risotto topped with parmesan and herbs" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Chef's Choice</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Truffle Mushroom Risotto</h3>
+                <span class="dish-card__price">$24</span>
+              </div>
+              <p class="dish-card__desc">Wild mushrooms, parmesan, black truffle</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="100">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=800" alt="Grilled Atlantic salmon fillet served with seasonal vegetables" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Seafood</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Grilled Atlantic Salmon</h3>
+                <span class="dish-card__price">$29</span>
+              </div>
+              <p class="dish-card__desc">Herb butter, seasonal vegetables, lemon</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="200">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469?auto=format&fit=crop&q=80&w=800" alt="Classic beef tenderloin carved and served with peppercorn sauce" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Main Course</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Classic Beef Tenderloin</h3>
+                <span class="dish-card__price">$38</span>
+              </div>
+              <p class="dish-card__desc">Roasted vegetables, peppercorn sauce</p>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800" alt="Burrata and heirloom tomatoes dressed with basil oil and balsamic" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Starter</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Burrata &amp; Heirloom Tomato</h3>
+                <span class="dish-card__price">$18</span>
+              </div>
+              <p class="dish-card__desc">Basil oil, aged balsamic, sea salt</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="100">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=800" alt="Dark chocolate fondant dessert dusted with cocoa" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Dessert</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Dark Chocolate Fondant</h3>
+                <span class="dish-card__price">$13</span>
+              </div>
+              <p class="dish-card__desc">Vanilla bean gelato, cocoa crumb</p>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="200">
+            <figure class="dish-card__media">
+              <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=80&w=800" alt="Signature Savoria spritz cocktail with orange garnish" loading="lazy" width="800" height="600">
+              <span class="dish-card__tag">Cocktail</span>
+            </figure>
+            <div class="dish-card__body">
+              <div class="dish-card__row">
+                <h3 class="dish-card__name">Savoria Signature Spritz</h3>
+                <span class="dish-card__price">$15</span>
+              </div>
+              <p class="dish-card__desc">Aperitivo, prosecco, fresh orange</p>
+            </div>
+          </article>
+        </div>
+        <div class="signature__more reveal">
+          <a class="link-arrow" href="#menu">View Full Menu <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--gold">The Menu</p>
+          <h2 class="section-title section-title--light">A Seasonal Tasting</h2>
+          <p class="section-sub section-sub--muted">Our menu changes with the seasons. Here is a glimpse of what our chefs are crafting this month.</p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-starters" id="tab-starters" data-category="starters">Starters</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-main" id="tab-main" data-category="main">Main Course</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-seafood" id="tab-seafood" data-category="seafood">Seafood</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" data-category="desserts">Desserts</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-drinks" id="tab-drinks" data-category="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-panels">
+          <div class="menu-panel is-active" id="panel-starters" role="tabpanel" aria-labelledby="tab-starters" data-category="starters">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Burrata &amp; Heirloom Tomato</h3><span class="menu-item__dots"></span><span class="menu-item__price">$18</span></div>
+                <p class="menu-item__desc">Basil oil, aged balsamic, flaky sea salt <span class="diet diet--v">V</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Wild Mushroom Croquettes</h3><span class="menu-item__dots"></span><span class="menu-item__price">$14</span></div>
+                <p class="menu-item__desc">Parmesan cream, chive oil <span class="diet diet--v">V</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Crispy Calamari</h3><span class="menu-item__dots"></span><span class="menu-item__price">$16</span></div>
+                <p class="menu-item__desc">Saffron aioli, charred lemon</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Heirloom Beet Carpaccio</h3><span class="menu-item__dots"></span><span class="menu-item__price">$15</span></div>
+                <p class="menu-item__desc">Goat cheese, pistachio, honey <span class="diet diet--vg">VG</span> <span class="diet diet--gf">GF</span></p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-main" role="tabpanel" aria-labelledby="tab-main" data-category="main">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Classic Beef Tenderloin</h3><span class="menu-item__dots"></span><span class="menu-item__price">$38</span></div>
+                <p class="menu-item__desc">Roasted vegetables, peppercorn sauce</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Truffle Mushroom Risotto</h3><span class="menu-item__dots"></span><span class="menu-item__price">$24</span></div>
+                <p class="menu-item__desc">Wild mushrooms, parmesan, black truffle <span class="diet diet--v">V</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Herb-Roasted Chicken</h3><span class="menu-item__dots"></span><span class="menu-item__price">$27</span></div>
+                <p class="menu-item__desc">Pommes pur&eacute;e, pan jus, seasonal greens</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Braised Short Rib</h3><span class="menu-item__dots"></span><span class="menu-item__price">$32</span></div>
+                <p class="menu-item__desc">Red wine reduction, creamy polenta <span class="diet diet--gf">GF</span></p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-seafood" role="tabpanel" aria-labelledby="tab-seafood" data-category="seafood">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Grilled Atlantic Salmon</h3><span class="menu-item__dots"></span><span class="menu-item__price">$29</span></div>
+                <p class="menu-item__desc">Herb butter, seasonal vegetables, lemon <span class="diet diet--gf">GF</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Seared Diver Scallops</h3><span class="menu-item__dots"></span><span class="menu-item__price">$34</span></div>
+                <p class="menu-item__desc">Cauliflower pur&eacute;e, brown butter</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Pan-Seared Branzino</h3><span class="menu-item__dots"></span><span class="menu-item__price">$31</span></div>
+                <p class="menu-item__desc">Fennel, olives, white wine</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Lobster Linguine</h3><span class="menu-item__dots"></span><span class="menu-item__price">$42</span></div>
+                <p class="menu-item__desc">San Marzano tomato, basil</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" data-category="desserts">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Dark Chocolate Fondant</h3><span class="menu-item__dots"></span><span class="menu-item__price">$13</span></div>
+                <p class="menu-item__desc">Vanilla bean gelato, cocoa crumb <span class="diet diet--v">V</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Vanilla Cr&egrave;me Br&ucirc;l&eacute;e</h3><span class="menu-item__dots"></span><span class="menu-item__price">$12</span></div>
+                <p class="menu-item__desc">Fresh seasonal berries <span class="diet diet--v">V</span> <span class="diet diet--gf">GF</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Lemon Tart</h3><span class="menu-item__dots"></span><span class="menu-item__price">$11</span></div>
+                <p class="menu-item__desc">Italian meringue, raspberry <span class="diet diet--v">V</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Cheese Selection</h3><span class="menu-item__dots"></span><span class="menu-item__price">$19</span></div>
+                <p class="menu-item__desc">Seasonal accompaniments, honeycomb</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" data-category="drinks">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Espresso Martini</h3><span class="menu-item__dots"></span><span class="menu-item__price">$16</span></div>
+                <p class="menu-item__desc">Vodka, coffee, vanilla</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Savoria Signature Spritz</h3><span class="menu-item__dots"></span><span class="menu-item__price">$15</span></div>
+                <p class="menu-item__desc">Aperitivo, prosecco, fresh orange</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Aged Bourbon Old Fashioned</h3><span class="menu-item__dots"></span><span class="menu-item__price">$18</span></div>
+                <p class="menu-item__desc">Demerara, orange zest</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__head"><h3>Citrus Sparkler</h3><span class="menu-item__dots"></span><span class="menu-item__price">$9</span></div>
+                <p class="menu-item__desc">Yuzu, mint, soda <span class="diet diet--vg">VG</span> <span class="diet diet--gf">GF</span></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="menu-note reveal"><span class="diet diet--v">V</span> Vegetarian &nbsp;&nbsp;<span class="diet diet--vg">VG</span> Vegan &nbsp;&nbsp;<span class="diet diet--gf">GF</span> Gluten-free</p>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience__bg" aria-hidden="true"></div>
+      <div class="experience__overlay" aria-hidden="true"></div>
+      <div class="container experience__content">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--gold">The Experience</p>
+          <h2 class="section-title section-title--light">More Than a Meal.</h2>
+          <p class="section-sub section-sub--muted">From the first welcome to the final course, every detail is designed to create an experience worth remembering.</p>
+        </div>
+        <ol class="experience__features">
+          <li class="experience__feature reveal">
+            <span class="experience__num">01</span>
+            <h3>Seasonal Ingredients</h3>
+            <p>Fresh ingredients selected according to the season, sourced from local farms and trusted purveyors.</p>
+          </li>
+          <li class="experience__feature reveal" data-delay="120">
+            <span class="experience__num">02</span>
+            <h3>Crafted With Care</h3>
+            <p>Every plate is thoughtfully prepared by our culinary team with patience, precision, and pride.</p>
+          </li>
+          <li class="experience__feature reveal" data-delay="240">
+            <span class="experience__num">03</span>
+            <h3>Memorable Atmosphere</h3>
+            <p>A warm, sophisticated environment designed for meaningful moments shared with the people you love.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">A Glimpse</p>
+          <h2 class="section-title">Moments at Savoria</h2>
+          <p class="section-sub">From our kitchen to your table, a look inside the Savoria experience.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-item reveal" data-caption="Tasting plate, chef's garden" aria-label="Open image: Tasting plate, chef's garden">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=900" alt="Elegantly plated dish on a dark ceramic plate" loading="lazy" width="900" height="1200">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="The dining room at dusk" aria-label="Open image: The dining room at dusk">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&q=80&w=900" alt="Interior of the restaurant dining room with warm lighting" loading="lazy" width="900" height="700">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="Plating the evening service" aria-label="Open image: Plating the evening service">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=900" alt="Chef carefully plating a dish in the kitchen" loading="lazy" width="900" height="1100">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="A table set for two" aria-label="Open image: A table set for two">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=900" alt="Intimate restaurant table set with candles and glassware" loading="lazy" width="900" height="700">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="Golden hour cocktail" aria-label="Open image: Golden hour cocktail">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80&w=900" alt="Craft cocktail with citrus garnish at the bar" loading="lazy" width="900" height="1200">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="Dessert of the evening" aria-label="Open image: Dessert of the evening">
+            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&q=80&w=900" alt="Layered dessert with chocolate and fresh berries" loading="lazy" width="900" height="700">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="Evening service in full swing" aria-label="Open image: Evening service in full swing">
+            <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&q=80&w=900" alt="Guests enjoying dinner in the softly lit dining room" loading="lazy" width="900" height="1100">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+          <button type="button" class="gallery-item reveal" data-caption="The table, spread" aria-label="Open image: The table, spread">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=900" alt="A spread of dishes shared across a dining table" loading="lazy" width="900" height="700">
+            <span class="gallery-item__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chef" id="chef">
+      <div class="container">
+        <div class="chef__grid">
+          <div class="chef__media reveal">
+            <figure class="chef__img">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&q=80&w=900" alt="Portrait of Executive Chef Alexander Reed in the Savoria kitchen" loading="lazy" width="900" height="1100">
+            </figure>
+          </div>
+          <div class="chef__content reveal" data-delay="120">
+            <p class="eyebrow">Meet the Chef</p>
+            <h2 class="section-title">Alexander Reed</h2>
+            <p class="section-text">Driven by curiosity and a deep respect for ingredients, Chef Alexander brings together classic culinary traditions and contemporary techniques. His menus tell the story of the land, the season, and the hands that grow what we serve.</p>
+            <p class="section-text">A graduate of the Culinary Institute of America with over fifteen years in Michelin-starred kitchens, Alexander joined Savoria in 2018 to create a dining room that feels like a gathering of friends.</p>
+            <ul class="chef__social" aria-label="Chef Alexander Reed on social media">
+              <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </a></li>
+              <li><a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.7 3H20l-6.1 7L21 21h-5.6l-4.4-5.7L6 21H3.7l6.5-7.4L3 3h5.8l4 5.2L17.7 3Zm-1 16.2h1.4L7.6 4.6H6.1l10.6 14.6Z"/></svg>
+              </a></li>
+              <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h2.5V4.5H14A3.5 3.5 0 0 0 10.5 8v2H8v3.5h2.5V21h3.5v-7.5h2.6l.4-3.5h-3V8Z"/></svg>
+              </a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Guest Stories</p>
+          <h2 class="section-title">Loved By Our Guests</h2>
+        </div>
+      </div>
+      <div class="container container--narrow">
+        <div class="testi reveal">
+          <div class="testi__viewport" id="testi-viewport">
+            <div class="testi__track" id="testi-track">
+              <blockquote class="testi__slide">
+                <div class="testi__stars" role="img" aria-label="Rated 5 out of 5 stars">
+                  <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p>&ldquo;An incredible dining experience from start to finish. The food, atmosphere, and service were exceptional.&rdquo;</p>
+                <footer class="testi__author">Sophia Martinez <span>Anniversary dinner</span></footer>
+              </blockquote>
+              <blockquote class="testi__slide">
+                <div class="testi__stars" role="img" aria-label="Rated 5 out of 5 stars">
+                  <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p>&ldquo;The tasting menu was a journey. Every course surprised us and the wine pairing was flawless. We will be back.&rdquo;</p>
+                <footer class="testi__author">James Carter <span>Wine pairing evening</span></footer>
+              </blockquote>
+              <blockquote class="testi__slide">
+                <div class="testi__stars" role="img" aria-label="Rated 5 out of 5 stars">
+                  <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p>&ldquo;Warm, elegant, and wonderfully personal. It feels less like a restaurant and more like being hosted at a friend&rsquo;s home.&rdquo;</p>
+                <footer class="testi__author">Elena Petrova <span>Weekend dinner</span></footer>
+              </blockquote>
+              <blockquote class="testi__slide">
+                <div class="testi__stars" role="img" aria-label="Rated 5 out of 5 stars">
+                  <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p>&ldquo;We celebrated our anniversary here and the team went above and beyond. The truffle risotto alone is worth the trip.&rdquo;</p>
+                <footer class="testi__author">Marcus &amp; Olivia Chen <span>Anniversary dinner</span></footer>
+              </blockquote>
+            </div>
+          </div>
+          <div class="testi__controls">
+            <button type="button" class="testi__arrow" id="testi-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testi__dots" id="testi-dots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button type="button" class="testi__arrow" id="testi-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation" id="reservations">
+      <div class="reservation__bg" aria-hidden="true"></div>
+      <div class="reservation__overlay" aria-hidden="true"></div>
+      <div class="container reservation__grid">
+        <div class="reservation__intro reveal">
+          <p class="eyebrow eyebrow--gold">Reservations</p>
+          <h2 class="section-title section-title--light">Your Table Awaits.</h2>
+          <p class="section-sub section-sub--muted">Make your next dining experience unforgettable. We hold tables for parties of up to eight, and we look forward to hosting you.</p>
+          <ul class="reservation__points">
+            <li>Complimentary welcome drink</li>
+            <li>Menus for every dietary need</li>
+            <li>Private dining for special occasions</li>
+          </ul>
+          <p class="reservation__phone">Prefer to call? <a href="tel:+15551234567">+1&nbsp;(555)&nbsp;123&#8209;4567</a></p>
+        </div>
+
+        <div class="reservation__form-card reveal" data-delay="120">
+          <form id="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="res-name">Full Name</label>
+                <input type="text" id="res-name" name="name" autocomplete="name" placeholder="Jane Doe" required>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="res-email">Email</label>
+                <input type="email" id="res-email" name="email" autocomplete="email" placeholder="jane@example.com" required>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="res-phone">Phone</label>
+                <input type="tel" id="res-phone" name="phone" autocomplete="tel" placeholder="+1 (555) 000-0000" required>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="res-date">Date</label>
+                <input type="date" id="res-date" name="date" required>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="res-time">Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="" selected disabled>Select a time</option>
+                  <option>5:00 PM</option>
+                  <option>5:30 PM</option>
+                  <option>6:00 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                </select>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="res-guests">Guests</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="" selected disabled>Number of guests</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option>
+                  <option>5</option><option>6</option><option>7</option><option>8+</option>
+                </select>
+                <p class="form-error" hidden></p>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="res-request">Special Request</label>
+                <textarea id="res-request" name="request" rows="3" placeholder="Allergies, celebrations, seating preferences&hellip;"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--gold btn--block">Reserve My Table</button>
+            <p class="form-success" id="res-success" hidden role="status">
+              <strong>Thank you &mdash; your table is reserved!</strong>
+              Our team will confirm by email shortly.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Find Us</p>
+          <h2 class="section-title">We&rsquo;d Love to Host You</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <h3 class="contact__title">Visit Us</h3>
+              <p>123 Culinary Avenue<br>New York, NY 10001</p>
+            </div>
+            <div class="contact__card">
+              <h3 class="contact__title">Opening Hours</h3>
+              <ul class="contact__hours">
+                <li><span>Monday &ndash; Thursday</span><span>5:00 PM &ndash; 10:00 PM</span></li>
+                <li><span>Friday &ndash; Saturday</span><span>5:00 PM &ndash; 11:00 PM</span></li>
+                <li><span>Sunday</span><span>4:00 PM &ndash; 9:00 PM</span></li>
+              </ul>
+            </div>
+            <div class="contact__card">
+              <h3 class="contact__title">Contact</h3>
+              <p><a href="tel:+15551234567">+1&nbsp;(555)&nbsp;123&#8209;4567</a></p>
+              <p><a href="mailto:hello@savoria.com">hello@savoria.com</a></p>
+            </div>
+            <div class="contact__social" role="group" aria-label="Social media">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Savoria on Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Savoria on Facebook">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h2.5V4.5H14A3.5 3.5 0 0 0 10.5 8v2H8v3.5h2.5V21h3.5v-7.5h2.6l.4-3.5h-3V8Z"/></svg>
+              </a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="Savoria on TikTok">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.6 3c.3 1.6 1.3 2.9 2.9 3.2v2.6c-1.2 0-2.3-.4-3.2-1v6.4a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v2.8a3 3 0 1 0 2.1 2.9V3h3.1Z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="contact__map reveal" data-delay="120">
+            <iframe
+              src="https://www.google.com/maps?q=East%20Village%2C%20New%20York%2C%20NY&output=embed"
+              title="Map to Savoria, 123 Culinary Avenue, New York"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#home">Savoria</a>
+          <p class="footer__tagline">Exceptional food. Meaningful moments.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer__social" role="group" aria-label="Social media">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h2.5V4.5H14A3.5 3.5 0 0 0 10.5 8v2H8v3.5h2.5V21h3.5v-7.5h2.6l.4-3.5h-3V8Z"/></svg>
+          </a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M16.6 3c.3 1.6 1.3 2.9 2.9 3.2v2.6c-1.2 0-2.3-.4-3.2-1v6.4a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v2.8a3 3 0 1 0 2.1 2.9V3h3.1Z"/></svg>
+          </a>
+        </div>
+        <form class="newsletter" id="newsletter-form" novalidate>
+          <label class="newsletter__label" for="newsletter-email">Join our table</label>
+          <div class="newsletter__row">
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button type="submit" class="btn btn--gold btn--sm">Subscribe</button>
+          </div>
+          <p class="newsletter__msg" id="newsletter-msg" hidden role="status">Welcome to the table &mdash; see you soon.</p>
+        </form>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Savoria. All rights reserved.</p>
+        <p>Fine Dining &bull; Est. 2018</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close image viewer">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+    </button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=900" alt="">
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 6 15 12 9 18"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
